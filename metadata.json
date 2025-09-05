@@ -1,0 +1,5 @@
+{
+  "name": "Hyper-realistic Student ID Card Generator",
+  "description": "An AI-powered application to generate realistic and customizable student ID cards for various universities around the world. Users can select a country and university, and the app will generate a student profile, photo, and university logo using AI.",
+  "requestFramePermissions": []
+}
